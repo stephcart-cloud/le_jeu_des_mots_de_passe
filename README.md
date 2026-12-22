@@ -42,7 +42,7 @@ Amener les élèves à comprendre les caractéristiques d'un mot de passe sécur
 1. **Présentation de la mission (5 minutes)**  
    Présentation du jeu et des consignes.
 
-2. **Jeu : identifier le mot de passe le plus sécurisé (15 minutes)**  
+2. **Jeu : identifier le mot de passe le plus sécurisé (10 minutes)**  
    Les élèves répondent individuellement aux quinze séries de quatre propositions. Ils disposent de 10 secondes par série et gagnent un point par bonne réponse.
 
 3. **Analyse des résultats**  
@@ -57,6 +57,8 @@ Les fichiers nécessaires à la réalisation de l'activité sont mis à disposit
 - **digistorm_jeu_des_mots_de_passe.zip** : fichier à importer dans Digistorm. Le jeu peut être modifié après importation.
 - **les_15_series.odt** : document modifiable contenant les quinze séries de quatre mots de passe et leur corrigé.
 - **les_15_series.pdf** : version PDF du document contenant les séries et le corrigé.
+- **le_jeu_des_mots_de_passe.odt** : document modifiable contenant le déroulement de l'activité.
+- **le_jeu_des_mots_de_passe.pdf** : version pdf du document modifiable contenant le déroulement de l'activité.
 
 ---
 
